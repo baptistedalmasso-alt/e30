@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BMW E30 316i Coupé à vendre</title>
+<meta name="claude:search" content="Fiche détaillée d'une BMW E30 316i coupé de 1990 à vendre : photos, caractéristiques, liste des travaux faits et des défauts connus, déroulement de la vente. Elle se lit comme un rapport d'état de garage, sur fond blanc avec un bleu profond. Annonce voiture d'occasion, fiche véhicule, youngtimer.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
+<style>
+/* VOICE: franc et précis, comme un vendeur qui n'a rien à cacher
+   IDEA: la fiche d'état qu'un garage remet avec une voiture : fait / à revoir
+   PICTURE: la voiture en photo, grande, en tête ; galerie à faire défiler
+   COLOUR and TYPE: blanc Alpin, encre, bleu profond ; orange pour ce qui est à revoir ; Barlow Condensed (proche du DIN) + Barlow
+   LAYOUT: photo et essentiel en premier écran, puis fait / à revoir côte à côte, puis la vente */
+:root{color-scheme:light dark;--bg:light-dark(#f6f6f3,#0f1216);--card:light-dark(#fff,#171b21);--ink:light-dark(#121417,#eceef1);--mute:light-dark(#5b616b,#9aa1ab);--line:light-dark(#e2e3df,#262b33);--blue:light-dark(#0b3d91,#7fa8ec);--warn:light-dark(#b4500f,#f0a060);--warnbg:light-dark(#fdf1e7,#2a1d14);--okbg:light-dark(#eaf0fa,#141e2e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+.wrap{max-width:1100px;margin:0 auto;padding:clamp(16px,3vw,40px) max(4vw,16px)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.gal{position:relative}
+.strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:14px;background:#000;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.strip figure{flex:0 0 100%;margin:0;scroll-snap-align:start;position:relative}
+.strip img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.strip figcaption{position:absolute;left:12px;bottom:12px;background:rgba(0,0,0,.6);color:#fff;font-size:13px;padding:4px 10px;border-radius:99px}
+.nav{display:flex;gap:8px;justify-content:space-between;align-items:center;margin-top:10px}
+.nav button{all:unset;cursor:pointer;width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;background:var(--card);font-size:20px}
+.nav button:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.dots{display:flex;gap:6px}.dots i{width:8px;height:8px;border-radius:50%;background:var(--line)}.dots i.on{background:var(--blue)}
+.where{color:var(--mute);font-weight:500;margin:0 0 6px}
+h1{font-size:clamp(36px,5vw,52px);font-weight:700}
+.sub{margin:8px 0 18px;color:var(--mute)}
+.price{font:700 clamp(44px,7vw,64px)/1 "Barlow Condensed",sans-serif;color:var(--blue);white-space:nowrap}
+.price small{display:block;font:500 15px/1.4 Barlow,sans-serif;color:var(--mute);margin-top:6px;white-space:normal}
+.call{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:22px 0}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 22px;border-radius:12px;background:var(--blue);color:light-dark(#fff,#0f1216);font:700 22px/1 "Barlow Condensed",sans-serif;text-decoration:none;white-space:nowrap}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.call span{color:var(--mute);font-size:15px}
+.specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line);margin:0}
+.specs div{padding:10px 0;border-bottom:1px solid var(--line)}
+.specs div:nth-child(odd){padding-right:12px}
+.specs dt{font-size:13px;color:var(--mute)}.specs dd{margin:0;font-weight:600}
+.sec{margin-top:clamp(36px,5vw,64px)}
+.sec>h2{font-size:clamp(30px,4vw,40px);margin-bottom:6px}
+.lead{color:var(--mute);margin:0 0 20px;max-width:65ch}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,2.5vw,26px)}
+.card h3{font-size:26px;display:flex;align-items:center;gap:10px;margin-bottom:4px}
+.card h4{margin:18px 0 6px;font-size:13px;font-weight:600;color:var(--mute)}
+.mark{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font:700 15px/1 Barlow,sans-serif;flex:none}
+.ok .mark{background:var(--okbg);color:var(--blue)}.ko .mark{background:var(--warnbg);color:var(--warn)}
+ul.l{list-style:none;margin:0;padding:0}
+ul.l li{padding:7px 0;border-top:1px solid var(--line)}
+ul.l li:first-child{border-top:0}
+.ko li{display:grid;gap:2px}
+.ko li b{font-weight:600}
+.ko li small{color:var(--mute);font-size:14px}
+.tag{justify-self:start;font-size:13px;font-weight:600;padding:2px 9px;border-radius:99px;background:var(--warnbg);color:var(--warn);margin-bottom:2px}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.steps li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.steps li b{display:block;font:700 20px/1.2 "Barlow Condensed",sans-serif;margin-bottom:4px}
+.foot{margin-top:clamp(36px,5vw,64px);padding:clamp(24px,4vw,40px);border-radius:16px;background:var(--blue);color:light-dark(#fff,#0f1216);display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.foot h2{font-size:clamp(28px,4vw,40px)}
+.foot .btn{background:light-dark(#fff,#0f1216);color:var(--blue)}
+.foot p{margin:4px 0 0;opacity:.85}
+@media(max-width:760px){.hero,.two{grid-template-columns:minmax(0,1fr)}.strip img{aspect-ratio:3/4}}
+@media(prefers-reduced-motion:no-preference){.strip{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <section class="hero">
+    <div class="gal">
+      <div class="strip" id="strip" tabindex="0" aria-label="Photos de la voiture">
+        <figure><img src="e30-1.jpg" alt="BMW E30 blanche vue de trois quarts avant"><figcaption>Trois quarts avant</figcaption></figure>
+        <figure><img src="e30-2.jpg" alt="Face avant de la BMW E30" loading="lazy"><figcaption>Face avant</figcaption></figure>
+        <figure><img src="e30-3.jpg" alt="Intérieur avec volant Quick Release et short shifter" loading="lazy"><figcaption>Intérieur</figcaption></figure>
+        <figure><img src="e30-4.jpg" alt="Arrière de la BMW E30 dans un garage" loading="lazy"><figcaption>Arrière</figcaption></figure>
+      </div>
+      <div class="nav">
+        <button type="button" id="prev" aria-label="Photo précédente">‹</button>
+        <div class="dots" id="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+        <button type="button" id="next" aria-label="Photo suivante">›</button>
+      </div>
+    </div>
+    <div>
+      <p class="where">À vendre · Aix-en-Provence (13)</p>
+      <h1>BMW E30 316i Coupé Phase 2</h1>
+      <p class="sub">1990 · Blanc Alpin · moteur M40B16 d'origine, jamais swappé</p>
+      <div class="price">8 900 €<small>Pas d'échange. Prix déjà revu à la baisse.</small></div>
+      <div class="call">
+        <a class="btn" href="tel:+33695296890">Appeler · 06 95 29 68 90</a>
+        <span>Appel ou SMS</span>
+      </div>
+      <dl class="specs">
+        <div><dt>Année</dt><dd>1990</dd></div>
+        <div><dt>Kilométrage</dt><dd>≈ 215 000 km, non garanti</dd></div>
+        <div><dt>Moteur</dt><dd>M40B16 essence, 100 ch</dd></div>
+        <div><dt>Boîte</dt><dd>Manuelle 5 vitesses</dd></div>
+        <div><dt>Contrôle technique</dt><dd>Sans défaut, avril 2026</dd></div>
+        <div><dt>Carrosserie</dt><dd>Coupé 2 portes, 5 places</dd></div>
+        <div><dt>Châssis</dt><dd>Sain</dd></div>
+        <div><dt>Factures</dt><dd>Disponibles</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>L'état de la voiture, sans surprise</h2>
+    <p class="lead">Tout ce qui a été fait depuis décembre 2024, et tout ce qui reste à revoir. Vous savez tout avant d'appeler.</p>
+    <div class="two">
+      <div class="card ok">
+        <h3><span class="mark" aria-hidden="true">✓</span>Ce qui a été fait</h3>
+        <h4>Mécanique</h4>
+        <ul class="l">
+          <li>Émetteur et récepteur d'embrayage neufs</li>
+          <li>Circuit de liquide de frein refait</li>
+          <li>Disques et plaquettes avant</li>
+          <li>Train avant complet</li>
+          <li>Moyeu de roue et roulements</li>
+          <li>Amortisseurs et butées avant et arrière</li>
+          <li>Barre anti-rapprochement</li>
+          <li>Pompe à essence, filtre à essence, filtre à air</li>
+          <li>Bougies et fils de bougies NGK</li>
+          <li>Contacteur de feu stop</li>
+          <li>2 pneus avant, moins de 3 000 km</li>
+          <li>Pare-brise et vérin de capot</li>
+        </ul>
+        <h4>Échappement</h4>
+        <ul class="l">
+          <li>Ligne complète neuve inox et titane, silencieux sport DTM</li>
+          <li>Collecteur inox</li>
+        </ul>
+        <h4>Style et confort</h4>
+        <ul class="l">
+          <li>Jantes JR9</li>
+          <li>Short shifter</li>
+          <li>Volant Quick Release DRIFT SHOP</li>
+          <li>Feux avant remplacés, angel eyes jaunes</li>
+          <li>Clignotants avant fumés</li>
+          <li>Vitres arrière et lunette teintées à 60 %, pose pro</li>
+          <li>Recharge à induction et porte-gobelet</li>
+        </ul>
+      </div>
+      <div class="card ko">
+        <h3><span class="mark" aria-hidden="true">!</span>Ce qu'il y a à revoir</h3>
+        <h4>À prévoir</h4>
+        <ul class="l">
+          <li><span class="tag">Entretien</span><b>Courroie de distribution</b><small>Dernière notée à 120 000 km, sans facture du premier propriétaire. Vérifiée en bon état par un mécanicien, à refaire par précaution.</small></li>
+          <li><span class="tag">Entretien</span><b>Vidange due</b><small>Dernière en avril 2026. Kit complet (huile et filtres) déjà acheté : monté avant la vente ou remis à l'acheteur.</small></li>
+          <li><span class="tag">À surveiller</span><b>Fuite d'essence quand le réservoir est plein</b><small>Par la mise à l'air ou le vase d'expansion, seulement réservoir plein.</small></li>
+        </ul>
+        <h4>Électrique</h4>
+        <ul class="l">
+          <li><b>Compteur hors service</b><small>Le kilométrage n'est donc pas garanti.</small></li>
+          <li><b>Plein phare avant droit</b><small>Ne s'allume pas.</small></li>
+          <li><b>Clignotant droit</b><small>Le commodo ne l'actionne pas.</small></li>
+        </ul>
+        <h4>Intérieur</h4>
+        <ul class="l">
+          <li><b>Tableau de bord craquelé</b></li>
+          <li><b>Sièges légèrement abîmés</b></li>
+          <li><b>Pas d'autoradio</b></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Comment se passe la vente</h2>
+    <p class="lead">Je l'utilise tous les jours et je n'ai plus les moyens de m'en occuper comme elle le mérite. Elle cherche un passionné.</p>
+    <ol class="steps">
+      <li><b>Vous appelez</b>Une question précise sur cette fiche ? Je réponds au téléphone ou par SMS.</li>
+      <li><b>Vous venez la voir</b>À Aix-en-Provence. Les factures sont là, vous regardez tout.</li>
+      <li><b>Papiers en règle</b>Carte grise, certificat de cession, certificat de non-gage, contrôle technique de moins de 6 mois, factures.</li>
+      <li><b>Défauts écrits</b>Les points ci-dessus sont notés et signés par nous deux le jour de la vente.</li>
+    </ol>
+  </section>
+
+  <section class="foot">
+    <div>
+      <h2>8 900 €, à voir à Aix-en-Provence</h2>
+      <p>Pas d'échange. Merci d'appeler plutôt que d'écrire « dernier prix ? ».</p>
+    </div>
+    <a class="btn" href="tel:+33695296890">06 95 29 68 90</a>
+  </section>
+</main>
+<script>
+{
+  const s=document.getElementById('strip'),dots=[...document.querySelectorAll('#dots i')];
+  const idx=()=>Math.round(s.scrollLeft/s.clientWidth);
+  const go=i=>s.scrollTo({left:Math.max(0,Math.min(dots.length-1,i))*s.clientWidth});
+  document.getElementById('prev').addEventListener('click',()=>go(idx()-1));
+  document.getElementById('next').addEventListener('click',()=>go(idx()+1));
+  s.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();go(idx()-1)}if(e.key==='ArrowRight'){e.preventDefault();go(idx()+1)}});
+  s.addEventListener('scroll',()=>{const i=idx();dots.forEach((d,j)=>d.classList.toggle('on',j===i))},{passive:true});
+}
+</script>
+</body>
+</html>
